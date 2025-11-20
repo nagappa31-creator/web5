@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My GitHub Pages Website</title>
+
+    <!-- 🌈 Embedded CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .content {
+            padding: 20px;
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background: #0073e6;
+            padding: 10px 20px;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #005bb5;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Hosted with GitHub Pages</p>
+    </header>
+
+    <section class="content">
+        <h2>About This Site</h2>
+        <p>This is a simple static website deployed using GitHub Pages. You can customize it with your own content, styling, and JavaScript.</p>
+
+        <button onclick="showMessage()">Click Me</button>
+        <p id="msg"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 My GitHub Pages Site</p>
+    </footer>
+
+    <!-- ⚡ Embedded JavaScript -->
+    <script>
+        function showMessage() {
+            document.getElementById("msg").innerHTML =
+                "Your GitHub Pages site is working perfectly! 🎉";
+        }
+    </script>
+
+</body>
+</html>
